@@ -51,5 +51,6 @@ Contains public sector information from the Care Quality Commission (CQC) and Fo
 
 1. Zenodo Permanent Academic DOI (DR 91): https://doi.org/10.5281/zenodo.25325710
 2. Kaggle Public Dataset (DR 92): https://www.kaggle.com/datasets/weiskopf/england-care-home-cqc-rating-age-152-councils
+- HuggingFace Datasets mirror: https://huggingface.co/datasets/amoswskpf/england-care-home-cqc-rating-age
 3. Wikidata Knowledge Graph Entity: https://www.wikidata.org/wiki/Q142669582
 4. Crunchbase Organisation Profile: https://www.crunchbase.com/organization/carekeep
