@@ -1,0 +1,26 @@
+rank,local_authority,slug,region,active_homes,total_beds,nursing_homes,dementia_homes,outstanding,good,requires_improvement,inadequate,not_yet_rated,inherited_ratings,inspected_last_12m,rated_5plus_years,pct_rated_5plus_years,median_rating_age_years,live_carekeep_url,embed_widget_url
+1,Wokingham,wokingham,South East,45,1362,12,23,5,36,4,0,0,6,7,29,64.4,5.94,https://carekeep.co.uk/wokingham/,https://carekeep.co.uk/embed/wokingham/
+2,Reading,reading,South East,32,1002,7,14,2,20,7,0,3,3,4,18,56.2,5.75,https://carekeep.co.uk/reading/,https://carekeep.co.uk/embed/reading/
+3,West Berkshire,west-berkshire,South East,44,1201,10,15,1,35,4,0,4,4,4,24,54.5,5.86,https://carekeep.co.uk/west-berkshire/,https://carekeep.co.uk/embed/west-berkshire/
+4,Birmingham,birmingham,West Midlands,278,7448,76,123,5,188,53,2,30,24,27,141,50.7,5.63,https://carekeep.co.uk/birmingham/,https://carekeep.co.uk/embed/birmingham/
+5,Cambridgeshire,cambridgeshire,East of England,138,5609,48,90,8,109,9,0,12,16,20,70,50.7,5.63,https://carekeep.co.uk/cambridgeshire/,https://carekeep.co.uk/embed/cambridgeshire/
+6,Telford and Wrekin,telford-and-wrekin,West Midlands,37,1311,13,21,1,26,7,0,3,1,4,18,48.6,5.14,https://carekeep.co.uk/telford-and-wrekin/,https://carekeep.co.uk/embed/telford-and-wrekin/
+7,Solihull,solihull,West Midlands,63,2410,18,31,1,53,6,0,3,3,13,30,47.6,4.97,https://carekeep.co.uk/solihull/,https://carekeep.co.uk/embed/solihull/
+8,Lewisham,lewisham,London,49,889,6,18,0,44,2,0,3,2,4,23,46.9,5.02,https://carekeep.co.uk/lewisham/,https://carekeep.co.uk/embed/lewisham/
+9,Sandwell,sandwell,West Midlands,93,2140,26,34,0,58,21,0,14,12,7,43,46.2,5.69,https://carekeep.co.uk/sandwell/,https://carekeep.co.uk/embed/sandwell/
+10,Thurrock,thurrock,East of England,26,676,5,12,1,22,2,0,1,2,5,12,46.2,4.5,https://carekeep.co.uk/thurrock/,https://carekeep.co.uk/embed/thurrock/
+11,Greenwich,greenwich,London,42,849,11,9,0,32,8,0,2,7,2,19,45.2,4.69,https://carekeep.co.uk/greenwich/,https://carekeep.co.uk/embed/greenwich/
+12,North Lincolnshire,north-lincolnshire,Yorkshire and The Humber,59,1943,8,39,6,39,12,0,2,4,8,26,44.1,4.52,https://carekeep.co.uk/north-lincolnshire/,https://carekeep.co.uk/embed/north-lincolnshire/
+13,Halton,halton,North West,25,747,7,14,0,18,5,1,1,1,6,11,44.0,3.87,https://carekeep.co.uk/halton/,https://carekeep.co.uk/embed/halton/
+14,North East Lincolnshire,north-east-lincolnshire,Yorkshire and The Humber,55,1837,13,38,5,39,7,1,3,11,8,24,43.6,4.65,https://carekeep.co.uk/north-east-lincolnshire/,https://carekeep.co.uk/embed/north-east-lincolnshire/
+15,Portsmouth,portsmouth,South East,30,939,9,20,1,21,8,0,0,2,6,13,43.3,4.72,https://carekeep.co.uk/portsmouth/,https://carekeep.co.uk/embed/portsmouth/
+16,Peterborough,peterborough,East of England,37,1582,11,23,2,27,4,0,4,1,2,16,43.2,4.9,https://carekeep.co.uk/peterborough/,https://carekeep.co.uk/embed/peterborough/
+17,"Herefordshire, County of",herefordshire-county-of,West Midlands,86,2227,30,47,6,64,10,2,4,6,13,37,43.0,4.43,https://carekeep.co.uk/herefordshire-county-of/,https://carekeep.co.uk/embed/herefordshire-county-of/
+18,Stoke-on-Trent,stoke-on-trent,West Midlands,84,2704,23,53,3,57,16,1,7,4,16,36,42.9,4.88,https://carekeep.co.uk/stoke-on-trent/,https://carekeep.co.uk/embed/stoke-on-trent/
+19,Windsor and Maidenhead,windsor-and-maidenhead,South East,42,1950,22,25,5,22,11,0,4,5,11,18,42.9,4.55,https://carekeep.co.uk/windsor-and-maidenhead/,https://carekeep.co.uk/embed/windsor-and-maidenhead/
+20,Oxfordshire,oxfordshire,South East,151,7129,90,125,13,99,15,1,23,9,23,64,42.4,4.99,https://carekeep.co.uk/oxfordshire/,https://carekeep.co.uk/embed/oxfordshire/
+21,Westmorland and Furness,westmorland-and-furness,North West,59,1931,18,41,2,48,5,0,4,11,6,25,42.4,4.81,https://carekeep.co.uk/westmorland-and-furness/,https://carekeep.co.uk/embed/westmorland-and-furness/
+22,Devon,devon,South West,309,8639,63,175,21,239,28,1,20,16,39,130,42.1,4.75,https://carekeep.co.uk/devon/,https://carekeep.co.uk/embed/devon/
+23,Shropshire,shropshire,West Midlands,116,3826,39,67,7,78,19,2,10,7,17,47,40.5,4.67,https://carekeep.co.uk/shropshire/,https://carekeep.co.uk/embed/shropshire/
+24,Hertfordshire,hertfordshire,East of England,257,10239,81,149,9,160,51,1,36,21,28,103,40.1,4.83,https://carekeep.co.uk/hertfordshire/,https://carekeep.co.uk/embed/hertfordshire/
+25,Staffordshire,staffordshire,West Midlands,273,9057,90,166,9,176,50,3,35,29,21,109,39.9,4.71,https://carekeep.co.uk/staffordshire/,https://carekeep.co.uk/embed/staffordshire/

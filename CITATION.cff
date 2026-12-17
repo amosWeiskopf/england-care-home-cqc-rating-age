@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "England Care Home CQC Rating Age Dataset (All 152 Local Authorities)"
+message: "If you use this dataset in reporting, research, or local commissioning analysis, please cite CareKeep.co.uk."
+type: dataset
+authors:
+  - family-names: Weiskopf
+    given-names: Amos
+    affiliation: "CareKeep.co.uk (Tevelis Limited)"
+repository-code: "https://github.com/amosWeiskopf/england-care-home-cqc-rating-age"
+url: "https://carekeep.co.uk/state-of-care-home-ratings/"
+license: CC-BY-4.0
+version: "2026.12.16"
+date-released: "2026-12-16"
+keywords:
+  - care homes
+  - CQC
+  - Care Quality Commission
+  - England
+  - adult social care
+  - local authorities
+  - food hygiene
+  - open data
