@@ -8,6 +8,7 @@ authors:
     affiliation: "CareKeep.co.uk (Tevelis Limited)"
 repository-code: "https://github.com/amosWeiskopf/england-care-home-cqc-rating-age"
 url: "https://carekeep.co.uk/state-of-care-home-ratings/"
+doi: "10.5281/zenodo.25325710"
 license: CC-BY-4.0
 version: "2026.12.16"
 date-released: "2026-12-16"

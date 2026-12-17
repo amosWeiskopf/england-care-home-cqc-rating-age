@@ -46,3 +46,10 @@ An older CQC rating date does not prove poor care. It records where no full CQC 
 ## Attribution and Licence
 
 Contains public sector information from the Care Quality Commission (CQC) and Food Standards Agency (FSA), licensed under the Open Government Licence v3.0. CareKeep is independent, payment-blind (0 paid rankings), and not endorsed by the CQC.
+
+## Permanent Mirrors & Knowledge Graph
+
+1. Zenodo Permanent Academic DOI (DR 91): https://doi.org/10.5281/zenodo.25325710
+2. Kaggle Public Dataset (DR 92): https://www.kaggle.com/datasets/weiskopf/england-care-home-cqc-rating-age-152-councils
+3. Wikidata Knowledge Graph Entity: https://www.wikidata.org/wiki/Q142669582
+4. Crunchbase Organisation Profile: https://www.crunchbase.com/organization/carekeep
