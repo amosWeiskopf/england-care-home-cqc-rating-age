@@ -14,6 +14,22 @@ Published and maintained by [CareKeep.co.uk](https://carekeep.co.uk/) (Tevelis L
 
 An older CQC rating date does not prove poor care. It records where no full CQC inspection report has been published for years, so families, journalists, and commissioners know when to ask fresher questions.
 
+## Free Embeddable England CQC Inspection-Age and Risk Checker (Zero Cookies)
+
+Check any English postcode, individual care home (`14,876` active homes), local authority (`152` councils), or multi-home care group (`1,702` groups) live at [https://carekeep.co.uk/tools/cqc-rating-age-checker/](https://carekeep.co.uk/tools/cqc-rating-age-checker/).
+
+UK journalists, local charities, and council adult-social-care pages can embed the zero-cookie checker directly with zero tracking scripts, zero login walls, and zero paid rankings:
+
+```html
+<iframe src="https://carekeep.co.uk/embed/cqc-rating-age-checker/" title="England Care-Home CQC Inspection Age and Risk Checker (CareKeep.co.uk)" style="width:100%;max-width:700px;height:680px;border:0;" loading="lazy"></iframe>
+```
+
+Pre-load any English council or care group directly via query parameters, for example Reading (`?kind=council&slug=reading`) or Barchester (`?kind=provider&slug=barchester-healthcare-homes-limited`):
+
+```html
+<iframe src="https://carekeep.co.uk/embed/cqc-rating-age-checker/?kind=council&slug=reading" title="Reading Care-Home CQC Inspection Age and Risk Checker (CareKeep.co.uk)" style="width:100%;max-width:700px;height:680px;border:0;" loading="lazy"></iframe>
+```
+
 ## Top 10 English Councils by Share of Homes Rated 5+ Years Ago (25+ Active Homes)
 
 | Rank | Local Authority | Region | Active Homes | Beds | Rated 5+ Yrs | Share | Median Age | Live Council Page |
@@ -38,10 +54,12 @@ An older CQC rating date does not prove poor care. It records where no full CQC 
 
 ## Live Interactive Lookup and Zero-Cookie Embeds
 
-1. National analysis and methodology: https://carekeep.co.uk/state-of-care-home-ratings/
-2. All 152 live council directories: https://carekeep.co.uk/councils/
-3. Free zero-cookie council rating-age embed widgets: https://carekeep.co.uk/embed/england/
-4. Plain-English care home guides for families: https://carekeep.co.uk/guides/
+1. Embeddable CQC Inspection-Age and Risk Checker: https://carekeep.co.uk/tools/cqc-rating-age-checker/
+2. Live zero-cookie iframe endpoint: https://carekeep.co.uk/embed/cqc-rating-age-checker/
+3. National analysis and methodology: https://carekeep.co.uk/state-of-care-home-ratings/
+4. All 152 live council directories: https://carekeep.co.uk/councils/
+5. Free zero-cookie council rating-age embed widgets: https://carekeep.co.uk/embed/england/
+6. Plain-English care home guides for families: https://carekeep.co.uk/guides/
 
 ## Attribution and Licence
 
@@ -49,8 +67,8 @@ Contains public sector information from the Care Quality Commission (CQC) and Fo
 
 ## Permanent Mirrors & Knowledge Graph
 
-1. Zenodo Permanent Academic DOI (DR 91): https://doi.org/10.5281/zenodo.25325710
-2. Kaggle Public Dataset (DR 92): https://www.kaggle.com/datasets/weiskopf/england-care-home-cqc-rating-age-152-councils
-- HuggingFace Datasets mirror: https://huggingface.co/datasets/amoswskpf/england-care-home-cqc-rating-age
-3. Wikidata Knowledge Graph Entity: https://www.wikidata.org/wiki/Q142669582
-4. Crunchbase Organisation Profile: https://www.crunchbase.com/organization/carekeep
+1. Zenodo Permanent Academic DOI: https://doi.org/10.5281/zenodo.25325710
+2. Kaggle Public Dataset: https://www.kaggle.com/datasets/weiskopf/england-care-home-cqc-rating-age-152-councils
+3. HuggingFace Public Dataset: https://huggingface.co/datasets/amoswskpf/england-care-home-cqc-rating-age
+4. Wikidata Knowledge Graph Entity: https://www.wikidata.org/wiki/Q142669582
+5. Crunchbase Organisation Profile: https://www.crunchbase.com/organization/carekeep
